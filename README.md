@@ -1,51 +1,57 @@
-# MediGuide — Local AI Symptom-to-Treatment Assistant (In Progress)
+# MediGuide — Local AI Symptom-to-Treatment Assistant
 
-MediGuide is a work-in-progress local web application designed to take a
-free-text description of a user's symptoms, classify the most likely
-condition using a Scikit-learn text-classification model, and surface a
+MediGuide is a fully local, chat-driven web application that takes a
+free-text description of a user's symptoms, classifies the most likely
+condition using a Scikit-learn text-classification pipeline, and returns a
 structured, clinical-style report — predicted condition, statistical
-confidence, and mapped treatment guidance.
+confidence, and mapped treatment guidance — through a live two-panel
+dashboard.
 
-> **Status: 🚧 In development — not yet fully functional.**
-> The backend (ML model + Flask API) and frontend (React + Tailwind UI)
-> exist as separate pieces and are currently being wired together and
-> tested. This repo reflects active, ongoing work.
+> **Status: ✅ Complete and fully functional.**
+> The Flask ML backend and React/Tailwind frontend are wired together and
+> tested end-to-end.
 
-The intended design is a fully local, chat-driven dashboard: a Flask API
+The app is built as a fully local, chat-driven dashboard: a Flask REST API
 serves a locally trained ML model, and a React frontend renders a
 two-panel "AI health companion" chat experience. No cloud services,
 external APIs, or internet connection are required at runtime — everything
-is meant to run entirely on a personal computer, offline.
+runs entirely on a personal computer, offline.
 
 > **Disclaimer:** MediGuide is a portfolio / educational project. It does
 > not provide real medical diagnoses and should never be used as a
 > substitute for professional healthcare advice.
 
+---
 
+## Features
 
-## Planned Features
-
-- **Conversational triage** — an AI companion guides the user through
-  describing symptoms in natural language, chat-style.
+- **Conversational triage** — a humanized AI companion guides the user
+  through describing symptoms in natural language, chat-style, with
+  quick-start suggestion chips.
 - **Local ML inference** — a `TfidfVectorizer` + `LogisticRegression`
-  pipeline classifies free text across 20 common conditions, entirely on
-  CPU, with no internet dependency.
-- **Dynamic clinical report** — a live-updating panel intended to show the
-  predicted condition, confidence score, severity level, recommended
-  actions, OTC suggestions, and red-flag warning signs.
-- **Zero external dependencies at runtime** — once fully set up, the app
-  should work completely offline.
+  pipeline classifies free-text symptom descriptions across 20 common
+  conditions, trained on ~1,200 synthesized records, entirely on CPU with
+  no internet dependency (holds ~99% accuracy on a held-out test split).
+- **Keyword extraction** — uses spaCy for NLP-based keyword extraction when
+  available, with an automatic string-matching fallback so the app never
+  breaks due to an optional dependency.
+- **Dynamic clinical report** — a live-updating panel showing the predicted
+  condition, confidence score (with visual bar), severity-based color
+  coding, alternative possibilities, recommended actions, OTC suggestions,
+  and red-flag warning signs to seek professional care.
+- **Zero external dependencies at runtime** — the entire app, model
+  included, runs completely offline once dependencies are installed.
 
 ---
 
 ## Tech Stack
 
-| Layer      | Technology                                              |
-|------------|-----------------------------------------------------------|
-| ML / Data  | Python, Scikit-learn (`TfidfVectorizer`, `LogisticRegression`) |
-| Backend    | Flask, Flask-CORS                                          |
-| Frontend   | React, Vite, Tailwind CSS                                  |
-| Data store | Local JSON payload (`treatments.json`) — no database needed |
+| Layer      | Technology                                                     |
+|------------|-----------------------------------------------------------------|
+| ML / Data  | Python, Scikit-learn (`TfidfVectorizer`, `LogisticRegression`)  |
+| Backend    | Flask, Flask-CORS, spaCy (optional)                             |
+| Frontend   | React 19, Vite, Tailwind CSS v4                                 |
+| Data store | Local JSON payload (`treatments.json`) — no database needed     |
 
 ---
 
@@ -54,8 +60,8 @@ is meant to run entirely on a personal computer, offline.
 ```
 MediGuide/
 ├── backend/
-│   ├── train_model.py       # Builds & exports the ML pipeline
-│   ├── app.py                # Flask API
+│   ├── train_model.py       # Builds, trains, and exports the ML pipeline
+│   ├── app.py                # Flask API (/api/predict, /api/health, /api/conditions)
 │   ├── treatments.json       # Condition -> treatment guidance mapping
 │   └── requirements.txt
 │
@@ -68,39 +74,50 @@ MediGuide/
 │       ├── main.jsx
 │       ├── App.jsx
 │       ├── index.css
-│       └── components/       # UI components (in progress)
+│       └── components/
+│           └── MediGuideDashboard.jsx   # Chat panel + clinical report panel
 │
 └── README.md
 ```
 
 ---
 
-## Current Progress
+## Setup & Run Locally
 
-- [x] ML training script (`train_model.py`) — builds and trains the model
-- [x] Flask backend (`app.py`) with `/api/predict` endpoint
-- [x] Treatment data mapping (`treatments.json`)
-- [x] Frontend scaffolded with Vite + React + Tailwind
-- [ ] Frontend chat/report UI components — in progress
-- [ ] Backend and frontend fully connected and tested end-to-end
-- [ ] Final polish and demo-ready build
+**Backend**
+
+```bash
+cd backend
+python -m venv .venv
+.venv\Scripts\activate      # Windows
+# source .venv/bin/activate  # macOS/Linux
+
+pip install -r requirements.txt
+python train_model.py        # trains and saves model.pkl + vectorizer.pkl
+python app.py                # runs on http://localhost:5000
+```
+
+**Frontend** (in a separate terminal)
+
+```bash
+cd frontend
+npm install
+npm run dev                  # runs on http://localhost:5173
+```
+
+Open `http://localhost:5173` in your browser. The Vite dev server proxies
+`/api` requests directly to the Flask backend, so no manual CORS or URL
+configuration is needed.
 
 ---
 
-## Setup (once complete)
+## API Endpoints
 
-```bash
-# Backend
-cd backend
-pip install -r requirements.txt
-python train_model.py
-python app.py
-
-# Frontend (separate terminal)
-cd frontend
-npm install
-npm run dev
-```
+| Method | Route             | Description                                          |
+|--------|-------------------|-------------------------------------------------------|
+| GET    | `/api/health`     | Liveness check + model/spaCy status                   |
+| POST   | `/api/predict`    | `{ "text": "..." }` → prediction + treatment report   |
+| GET    | `/api/conditions` | List of all conditions the model can classify         |
 
 ---
 
