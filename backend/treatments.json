@@ -1,0 +1,242 @@
+{
+  "Common Cold": {
+    "summary": "A mild, self-limiting viral infection of the upper respiratory tract.",
+    "severity": "low",
+    "recommended_actions": [
+      "Rest and stay well hydrated with water, herbal tea, or broth.",
+      "Use saline nasal spray or steam inhalation to ease congestion.",
+      "Over-the-counter decongestants or antihistamines can relieve symptoms.",
+      "Warm salt-water gargles help soothe a sore throat."
+    ],
+    "otc_suggestions": ["Paracetamol", "Saline nasal spray", "Throat lozenges"],
+    "seek_help_if": ["Fever above 103°F (39.4°C)", "Symptoms last longer than 10 days", "Difficulty breathing"]
+  },
+  "Influenza": {
+    "summary": "A contagious viral respiratory illness with sudden onset of systemic symptoms.",
+    "severity": "medium",
+    "recommended_actions": [
+      "Rest at home and avoid contact with others for at least 24 hours after fever subsides.",
+      "Stay hydrated and consider electrolyte drinks.",
+      "Antiviral medication may help if started within 48 hours of symptom onset (consult a doctor).",
+      "Use fever reducers such as paracetamol or ibuprofen as directed."
+    ],
+    "otc_suggestions": ["Paracetamol", "Ibuprofen", "Electrolyte solution"],
+    "seek_help_if": ["Difficulty breathing", "Chest pain", "Persistent high fever", "Confusion"]
+  },
+  "Migraine": {
+    "summary": "A neurological condition causing intense, often one-sided, throbbing headaches.",
+    "severity": "medium",
+    "recommended_actions": [
+      "Rest in a dark, quiet room at the first sign of an attack.",
+      "Apply a cold compress to the forehead or neck.",
+      "Consider an OTC pain reliever formulated for migraines early in the attack.",
+      "Identify and avoid personal triggers (certain foods, stress, poor sleep)."
+    ],
+    "otc_suggestions": ["Ibuprofen", "Aspirin/caffeine combination", "Anti-nausea medication"],
+    "seek_help_if": ["Sudden, 'worst-ever' headache", "Headache with fever and stiff neck", "Vision loss or weakness"]
+  },
+  "Tension Headache": {
+    "summary": "The most common type of headache, linked to muscle tension and stress.",
+    "severity": "low",
+    "recommended_actions": [
+      "Apply a warm compress to the neck and shoulders.",
+      "Practice relaxation techniques or gentle stretching.",
+      "Stay hydrated and maintain regular sleep patterns.",
+      "OTC pain relievers can be used occasionally."
+    ],
+    "otc_suggestions": ["Paracetamol", "Ibuprofen"],
+    "seek_help_if": ["Headaches becoming more frequent or severe", "Headache after a head injury"]
+  },
+  "Gastroenteritis": {
+    "summary": "Inflammation of the stomach and intestines, usually caused by a viral or bacterial infection.",
+    "severity": "medium",
+    "recommended_actions": [
+      "Sip clear fluids and oral rehydration solutions frequently.",
+      "Eat bland foods (rice, toast, bananas) once tolerated.",
+      "Avoid dairy, caffeine, and fatty foods until recovered.",
+      "Rest and wash hands frequently to prevent spread."
+    ],
+    "otc_suggestions": ["Oral rehydration salts", "Loperamide (short-term, adults only)"],
+    "seek_help_if": ["Signs of dehydration", "Blood in stool", "High fever", "Symptoms lasting more than 3 days"]
+  },
+  "Acid Reflux (GERD)": {
+    "summary": "A digestive condition where stomach acid frequently flows back into the esophagus.",
+    "severity": "low",
+    "recommended_actions": [
+      "Avoid large meals and lying down right after eating.",
+      "Elevate the head of the bed by 6-8 inches.",
+      "Limit spicy, fatty, or acidic foods, caffeine, and alcohol.",
+      "Consider an OTC antacid or acid reducer."
+    ],
+    "otc_suggestions": ["Antacids", "H2 blockers (famotidine)", "Proton pump inhibitors"],
+    "seek_help_if": ["Difficulty swallowing", "Unintentional weight loss", "Vomiting blood"]
+  },
+  "Allergic Rhinitis": {
+    "summary": "An allergic response causing inflammation of the nasal passages.",
+    "severity": "low",
+    "recommended_actions": [
+      "Identify and reduce exposure to allergens (pollen, dust, pet dander).",
+      "Use saline nasal rinses to clear allergens.",
+      "Antihistamines or nasal corticosteroid sprays can control symptoms.",
+      "Keep windows closed during high pollen count days."
+    ],
+    "otc_suggestions": ["Antihistamines (loratadine, cetirizine)", "Nasal corticosteroid spray"],
+    "seek_help_if": ["Symptoms interfere significantly with daily life", "Signs of sinus infection"]
+  },
+  "Asthma": {
+    "summary": "A chronic condition causing inflammation and narrowing of the airways.",
+    "severity": "medium",
+    "recommended_actions": [
+      "Use a prescribed rescue inhaler at the first sign of symptoms.",
+      "Identify and avoid personal triggers (smoke, allergens, cold air).",
+      "Follow a written asthma action plan if one has been provided.",
+      "Monitor symptoms with a peak flow meter if available."
+    ],
+    "otc_suggestions": ["Prescribed bronchodilator (consult physician)"],
+    "seek_help_if": ["Severe shortness of breath", "Lips or face turning blue", "Rescue inhaler not helping"]
+  },
+  "Bronchitis": {
+    "summary": "Inflammation of the airways in the lungs, often following a cold or flu.",
+    "severity": "medium",
+    "recommended_actions": [
+      "Rest and drink plenty of fluids to loosen mucus.",
+      "Use a humidifier to ease breathing.",
+      "Avoid smoke and other airway irritants.",
+      "OTC cough suppressants or expectorants may help."
+    ],
+    "otc_suggestions": ["Expectorant cough syrup", "Paracetamol"],
+    "seek_help_if": ["Cough lasting more than 3 weeks", "Coughing up blood", "High fever with chills"]
+  },
+  "Pneumonia": {
+    "summary": "An infection that inflames the air sacs in one or both lungs, which may fill with fluid.",
+    "severity": "high",
+    "recommended_actions": [
+      "Seek medical evaluation promptly — pneumonia often requires antibiotics or antivirals.",
+      "Rest completely and stay well hydrated.",
+      "Use a humidifier and take prescribed fever reducers as needed.",
+      "Follow up with a healthcare provider to confirm recovery."
+    ],
+    "otc_suggestions": ["Paracetamol (fever)", "Consult a doctor for antibiotics"],
+    "seek_help_if": ["Difficulty breathing", "Bluish lips or face", "Chest pain", "Confusion", "High fever"]
+  },
+  "Urinary Tract Infection": {
+    "summary": "A bacterial infection affecting any part of the urinary system.",
+    "severity": "medium",
+    "recommended_actions": [
+      "Drink plenty of water to help flush bacteria from the urinary tract.",
+      "Avoid caffeine and alcohol, which can irritate the bladder.",
+      "A healthcare provider will likely prescribe antibiotics.",
+      "Urinate frequently and avoid holding urine for long periods."
+    ],
+    "otc_suggestions": ["Phenazopyridine (symptom relief only)", "Consult a doctor for antibiotics"],
+    "seek_help_if": ["Fever and chills", "Back or side pain", "Blood in urine"]
+  },
+  "Iron-Deficiency Anemia": {
+    "summary": "A condition where blood lacks enough healthy red blood cells due to low iron.",
+    "severity": "medium",
+    "recommended_actions": [
+      "Increase intake of iron-rich foods (leafy greens, red meat, legumes).",
+      "Pair iron-rich foods with vitamin C to improve absorption.",
+      "Consider an iron supplement if recommended by a doctor.",
+      "Get blood work done to confirm and monitor iron levels."
+    ],
+    "otc_suggestions": ["Iron supplements (as advised by a physician)", "Vitamin C supplement"],
+    "seek_help_if": ["Severe fatigue or fainting", "Rapid heartbeat", "Chest pain"]
+  },
+  "Type 2 Diabetes": {
+    "summary": "A chronic condition affecting how the body processes blood sugar (glucose).",
+    "severity": "high",
+    "recommended_actions": [
+      "Schedule an appointment for blood glucose testing and diagnosis confirmation.",
+      "Adopt a balanced diet low in refined sugars and processed carbs.",
+      "Increase physical activity as tolerated.",
+      "Monitor for symptoms and follow up regularly with a healthcare provider."
+    ],
+    "otc_suggestions": ["Consult a doctor before starting any medication"],
+    "seek_help_if": ["Very high or very low blood sugar symptoms", "Confusion", "Fruity-smelling breath", "Rapid breathing"]
+  },
+  "Hypertension": {
+    "summary": "Persistently elevated blood pressure that can strain the heart and blood vessels.",
+    "severity": "high",
+    "recommended_actions": [
+      "Monitor blood pressure regularly with a home cuff if possible.",
+      "Reduce sodium intake and maintain a heart-healthy diet.",
+      "Engage in regular moderate exercise as approved by a doctor.",
+      "Limit alcohol and avoid tobacco use."
+    ],
+    "otc_suggestions": ["Consult a doctor before starting any medication"],
+    "seek_help_if": ["Blood pressure above 180/120", "Severe headache", "Chest pain", "Shortness of breath"]
+  },
+  "Hypothyroidism": {
+    "summary": "A condition in which the thyroid gland doesn't produce enough thyroid hormone.",
+    "severity": "medium",
+    "recommended_actions": [
+      "Schedule blood work (TSH test) to confirm diagnosis.",
+      "Discuss thyroid hormone replacement therapy with a physician if confirmed.",
+      "Maintain a balanced diet and regular exercise routine.",
+      "Track symptoms like weight, energy, and mood over time."
+    ],
+    "otc_suggestions": ["Consult a doctor for thyroid hormone therapy"],
+    "seek_help_if": ["Severe fatigue", "Swelling in the neck", "Irregular heartbeat"]
+  },
+  "Contact Dermatitis": {
+    "summary": "A red, itchy rash caused by direct contact with an irritating substance or allergen.",
+    "severity": "low",
+    "recommended_actions": [
+      "Identify and remove the irritant or allergen source.",
+      "Wash the affected area gently with mild soap and water.",
+      "Apply a soothing, fragrance-free moisturizer or OTC hydrocortisone cream.",
+      "Avoid scratching to prevent skin damage or infection."
+    ],
+    "otc_suggestions": ["Hydrocortisone cream", "Antihistamines (for itching)", "Fragrance-free moisturizer"],
+    "seek_help_if": ["Rash spreading rapidly", "Signs of infection (pus, warmth)", "Severe swelling"]
+  },
+  "Conjunctivitis": {
+    "summary": "Inflammation of the membrane covering the eye, commonly known as pink eye.",
+    "severity": "low",
+    "recommended_actions": [
+      "Avoid touching or rubbing the eyes; wash hands frequently.",
+      "Apply a cool, damp cloth to soothe irritation.",
+      "Use OTC lubricating eye drops for comfort.",
+      "Avoid sharing towels, pillows, or eye makeup while symptomatic."
+    ],
+    "otc_suggestions": ["Lubricating eye drops", "Antihistamine eye drops (for allergic type)"],
+    "seek_help_if": ["Eye pain", "Vision changes", "Intense redness", "Thick discharge"]
+  },
+  "Sinusitis": {
+    "summary": "Inflammation or swelling of the tissue lining the sinuses, often after a cold.",
+    "severity": "low",
+    "recommended_actions": [
+      "Use saline nasal rinses to clear congestion.",
+      "Apply warm compresses to the face to relieve pressure.",
+      "Stay hydrated to thin mucus secretions.",
+      "OTC decongestants may provide short-term relief."
+    ],
+    "otc_suggestions": ["Saline nasal spray", "Decongestants", "Paracetamol"],
+    "seek_help_if": ["Symptoms lasting more than 10 days", "High fever", "Severe facial pain or swelling"]
+  },
+  "Anxiety Disorder": {
+    "summary": "A mental health condition characterized by persistent, excessive worry and physical tension.",
+    "severity": "medium",
+    "recommended_actions": [
+      "Practice deep breathing or grounding exercises during moments of high anxiety.",
+      "Maintain a regular sleep schedule and limit caffeine intake.",
+      "Consider speaking with a licensed mental health professional.",
+      "Regular physical activity can help reduce overall anxiety levels."
+    ],
+    "otc_suggestions": ["Consult a healthcare provider for personalized guidance"],
+    "seek_help_if": ["Thoughts of self-harm", "Panic attacks interfering with daily life", "Persistent distress"]
+  },
+  "Insomnia": {
+    "summary": "Difficulty falling asleep, staying asleep, or getting restorative sleep.",
+    "severity": "low",
+    "recommended_actions": [
+      "Maintain a consistent sleep and wake schedule, even on weekends.",
+      "Limit screen time and caffeine in the hours before bed.",
+      "Create a cool, dark, and quiet sleep environment.",
+      "Consider relaxation techniques such as light reading or meditation before bed."
+    ],
+    "otc_suggestions": ["Melatonin (short-term use)", "Consult a doctor if symptoms persist"],
+    "seek_help_if": ["Insomnia persisting beyond a few weeks", "Significant impact on daily functioning"]
+  }
+}

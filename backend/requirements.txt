@@ -1,0 +1,8 @@
+flask==3.0.3
+flask-cors==4.0.1
+scikit-learn==1.5.1
+numpy==1.26.4
+
+# Optional (enables richer keyword extraction in app.py).
+# If skipped, app.py automatically falls back to string matching.
+# spacy==3.7.5
